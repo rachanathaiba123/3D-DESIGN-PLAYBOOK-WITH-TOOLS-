@@ -1,6 +1,6 @@
 # 3D Design Playbook with Tools
 
-A practical, end-to-end playbook for 3D design — from fundamentals and modeling to texturing, lighting, animation, optimization, 3D printing, and real-time/web 3D — with a curated catalog of the tools used at each stage.
+A practical, end-to-end playbook for 3D design — from fundamentals and modeling to texturing, lighting, animation, optimization, 3D printing, and real-time/web 3D — with a curated catalog of the tools used at each stage and a library of recallable master prompts.
 
 ## Who this is for
 
@@ -26,6 +26,8 @@ A practical, end-to-end playbook for 3D design — from fundamentals and modelin
 │   └── 08-web-realtime-3d.md
 ├── tools/              # Tool catalog and selection guide
 │   └── tools-catalog.md
+├── prompts/            # Recallable master prompts (MP-01 … MP-14)
+│   └── master-prompts.md
 ├── templates/          # Reusable checklists
 │   └── project-checklist.md
 └── assets/             # Images, reference files, sample scenes
@@ -43,6 +45,12 @@ A practical, end-to-end playbook for 3D design — from fundamentals and modelin
 | Ship it | [06 Optimization & Export](playbooks/06-optimization-export.md) | glTF, FBX, USD, Draco |
 | Print it | [07 3D Printing](playbooks/07-3d-printing.md) | PrusaSlicer, Cura, Meshmixer |
 | Put it on the web | [08 Web & Real-time 3D](playbooks/08-web-realtime-3d.md) | three.js, Babylon.js, Unity, Unreal |
+
+## Master prompts (recall by ID)
+
+[prompts/master-prompts.md](prompts/master-prompts.md) contains 14 fill-in-the-blank master prompts, one per pipeline need — concept briefs, text-to-3D, turnarounds, retopo/UV plans, PBR materials, lighting recipes, render critique, rig briefs, print audits, web-3D code, and troubleshooting.
+
+Recall them by ID: `MP-01` concept brief · `MP-06` PBR material · `MP-09` render critique · `MP-11` print audit · `MP-14` troubleshooting — full index at the top of the file. Copy the block, replace the `{{variables}}`, paste into your AI tool.
 
 ## Quick start (zero-budget path)
 
